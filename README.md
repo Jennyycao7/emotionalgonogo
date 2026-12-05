@@ -108,12 +108,15 @@ Sample trial illustration:
 - **Spacebar:** Press to indicate the facial expression in the trial matches the go face
 - **No response:** Indicates the facial expression in the trial matches the no-go face
 
-## Output csv file (columns)
+## Output csv file
+
+What each column means: 
 
 <img width="401" height="287" alt="image" src="https://github.com/user-attachments/assets/5386c46a-e8ba-4576-9a67-6f8a7af239b8" />
 
 
 Here is an example of the CSV for each participant:
+
 <img width="640" height="749" alt="image" src="https://github.com/user-attachments/assets/512a61b2-d1a8-4f1e-ae7a-a106ac59a26f" />
 
 ## Analysis
