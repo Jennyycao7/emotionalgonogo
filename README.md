@@ -97,11 +97,15 @@ Sample trial illustration:
 
 ## Running the Experiment
 
-1. Open PsychoPy coder
-2. Navigate to the project directory and open emotionalgonogo.py found in the emotionalgonogo/experiment file path
-3. Run the code
-4. Enter participant information (ID, Session number, Age, Gender) in the dialog box that appears
-5. Follow the on-screen instructions
+1. Download the code emotionalgonogo.py found in the emotionalgonogo/experiment file path
+2. Download the trial list trial_conditions.csv found in the emotionalgonogo/experiment file path
+3. Download the 2 stimuli images happy.png and angry.png in found in the emotionalgonogo/experiment/stimuli file path
+4. Save all the above in the same project directory
+5. Open PsychoPy coder
+6. Navigate to the project directory and open emotionalgonogo.py
+7. Run the code
+8. Enter participant information (ID, Session number, Age, Gender) in the dialog box that appears
+9. Follow the on-screen instructions
 
 ## During the Experiment
 
@@ -123,11 +127,12 @@ Here is an example of the CSV for each participant:
 
 ### How to run analysis: 
 
-1. Download the analysis file CCPX4199_final.ipynb and the sample output emotional_go_nogo_2.csv
-2. Open Colab. Go to colab.research.google.com and sign in
-3. Open the notebook. Choose File > Upload notebook and select CCPX4199_final.ipynb
-4. Run the cells. Run one cell, or run everything in order with Runtime > Run all.
-5. At the second cell, you will be prompted to upload a file. Upload emotional_go_nogo_2.csv
+1. Download the analysis file CCPX4199_final.ipynb found in the emotionalgonogo/analysis file path
+2. Download the sample output emotional_go_nogo_2.csv found in the emotionalgonogo/data file path
+3. Open Colab. Go to colab.research.google.com and sign in
+4. Open the notebook. Choose File > Upload notebook and select CCPX4199_final.ipynb
+5. Run the cells. Run one cell, or run everything in order with Runtime > Run all.
+6. At the second cell, you will be prompted to upload a file. Upload emotional_go_nogo_2.csv
 
 ### Data visualization 
 
