@@ -121,6 +121,16 @@ Here is an example of the CSV for each participant:
 
 ## Analysis
 
+### How to run analysis: 
+
+1. Download the analysis file CCPX4199_final.ipynb and the sample output emotional_go_nogo_2.csv
+2. Open Colab. Go to colab.research.google.com and sign in
+3. Open the notebook. Choose File > Upload notebook and select CCPX4199_final.ipynb
+4. Run the cells. Run one cell, or run everything in order with Runtime > Run all.
+5. At the second cell, you will be prompted to upload a file. Upload emotional_go_nogo_2.csv
+
+### Data visualization 
+
 The following can be analyzed from data within or across blocks and trials:
 
 - **Accuracy:** Hit rate, commission error, correct rejections, omission error
@@ -131,7 +141,16 @@ For our experiment, we summarised go trials accuracy (%), no-go trials accuracy 
 
 <img width="678" height="475" alt="Screenshot 2026-12-05 at 10 58 41 AM" src="https://github.com/user-attachments/assets/096725fb-5fbe-40b9-b3dd-d5ea2d0069ff" /> 
 
-<img width="637" height="451" alt="Screenshot 2026-12-05 at 10 58 51 AM" src="https://github.com/user-attachments/assets/0c519471-faf0-4cf3-a2e3-a1e4a0471f56" />
+Interpretation of bar chart: 
+
+From the bar graph, go accuracy (%) was slightly higher when happy faces were the go cue than when angry faces were (100% vs ~94%), indicating more omission errors for angry_go. This is consistent with H2, but with so few trials the difference may reflect only one or two missed trials. No-go accuracy (%) was lower when happy faces were the no-go cue than when angry faces were (50% vs 75%), indicating more commission errors for happy faces. This is consistent with H1.
+
+
+<img width="626" height="457" alt="image" src="https://github.com/user-attachments/assets/bc98b14e-e4f0-46f6-893e-2798382e7a4a" />
+
+Interpretation of violin plot: 
+
+From the violin plot, the median reaction time on correct go trials was lower for angry_go than for happy_go, and the 25th to 75th percentile range was also lower. This does not support H3. Reaction times has more spread for happy_go, as shown by its wider interquartile range. These patterns come from a small number of trials and should be treated as preliminary.
 
 ## References
 
