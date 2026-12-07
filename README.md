@@ -100,12 +100,13 @@ Sample trial illustration:
 1. Download the code emotionalgonogo.py found in the emotionalgonogo/experiment file path
 2. Download the trial list trial_conditions.csv found in the emotionalgonogo/experiment file path
 3. Download the 2 stimuli images happy.png and angry.png in found in the emotionalgonogo/experiment/stimuli file path
-4. Save all the above in the same project directory
-5. Open PsychoPy coder
-6. Navigate to the project directory and open emotionalgonogo.py
-7. Run the code
-8. Enter participant information (ID, Session number, Age, Gender) in the dialog box that appears
-9. Follow the on-screen instructions
+5. Save all the above in the same project directory
+6. Download emotionalgonogo/experiment_requirements.txt and install all packages with pip install -r experiment_requirements.txt
+7. Open PsychoPy coder
+8. Navigate to the project directory and open emotionalgonogo.py
+9. Run the code
+10. Enter participant information (ID, Session number, Age, Gender) in the dialog box that appears
+11. Follow the on-screen instructions
 
 ## During the Experiment
 
@@ -129,10 +130,11 @@ Here is an example of the CSV for each participant:
 
 1. Download the analysis file CCPX4199_final.ipynb found in the emotionalgonogo/analysis file path
 2. Download the sample output emotional_go_nogo_2.csv found in the emotionalgonogo/data file path
-3. Open Colab. Go to colab.research.google.com and sign in
-4. Open the notebook. Choose File > Upload notebook and select CCPX4199_final.ipynb
-5. Run the cells. Run one cell, or run everything in order with Runtime > Run all.
-6. At the second cell, you will be prompted to upload a file. Upload emotional_go_nogo_2.csv
+3. Download emotionalgonogo/analysis_requirements.txt and install all packages with pip install -r analysis_requirements.txt
+4. Open Colab. Go to colab.research.google.com and sign in
+5. Open the notebook. Choose File > Upload notebook and select CCPX4199_final.ipynb
+6. Run the cells. Run one cell, or run everything in order with Runtime > Run all.
+7. At the second cell, you will be prompted to upload a file. Upload emotional_go_nogo_2.csv
 
 ### Data visualization 
 
